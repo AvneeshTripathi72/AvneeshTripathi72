@@ -1,12 +1,12 @@
 <!-- Animated Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner-v3.svg" alt="Avneesh Kumar Tripathi achievements animated banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner-v4.svg" alt="Avneesh Kumar Tripathi animated banner" />
 </div>
 
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://github.com/AvneeshTripathi72">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Cloud+%26+AWS+Builder;Founder+%26+CFO+%40+Magnevents;React+Native+Engineer;1%2C441%2B+DSA+Problems+Solved" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=640&lines=SE+%40+CFCS+Cloud+Solutions;CTO+%40+Magnevents;LeetCode+Knight+%7C+CodeChef+3%E2%98%85+%7C+CF+1200%2B;React+Native+Engineer;1%2C441%2B+DSA+Problems+Solved" alt="Typing SVG" />
   </a>
 </p>
 
@@ -47,11 +47,11 @@
 
 ### ⚡ About Me
 
-- 💼 **Software Developer Intern** at **CFCS Cloud Solutions** (Noida)
-- 🚀 **Founder & CFO** at **[Magnevents](https://www.magnevents.in/)**
+- 💼 **Software Engineer (SE)** at **CFCS Cloud Solutions** (Noida)
+- 🚀 **Founder & CTO** at **[Magnevents](https://www.magnevents.in/)**
 - 🎓 **B.Tech CSE '27** at **KIET Group of Institutions**, Ghaziabad (**8.32 CGPA**)
 - 📍 **Location:** Noida, Uttar Pradesh, India
-- 🏆 **Competitive Programming:** **1,441+ DSA problems solved** · **583+ active days** · LeetCode **1488** · CodeChef **1★**
+- 🏆 **Competitive Programming:** **1,441+ DSA problems solved** · **583+ active days** · LeetCode **Knight** · CodeChef **3★** · Codeforces **1200+**
 - 📫 **Contact:** [avneesh.tripathi.dev@gmail.com](mailto:avneesh.tripathi.dev@gmail.com)
 
 ---
@@ -158,8 +158,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/DSA_Solved-1%2C441%2B-4A1A2E?style=for-the-badge&logo=leetcode&logoColor=F5D0FE&labelColor=2B101B" alt="DSA Solved" />
   <img src="https://img.shields.io/badge/Active_Days-583%2B-6B2440?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=2B101B" alt="Active Coding Days" />
-  <img src="https://img.shields.io/badge/LeetCode-1488-4A1A2E?style=for-the-badge&logo=leetcode&logoColor=F0ABFC&labelColor=2B101B" alt="LeetCode Rating" />
-  <img src="https://img.shields.io/badge/CodeChef-1%E2%98%85-6B2440?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=2B101B" alt="CodeChef" />
+  <img src="https://img.shields.io/badge/LeetCode-Knight-4A1A2E?style=for-the-badge&logo=leetcode&logoColor=F0ABFC&labelColor=2B101B" alt="LeetCode Knight" />
+  <img src="https://img.shields.io/badge/CodeChef-3%E2%98%85-6B2440?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=2B101B" alt="CodeChef 3 Star" />
+  <img src="https://img.shields.io/badge/Codeforces-1200%2B-4A1A2E?style=for-the-badge&logo=codeforces&logoColor=F5D0FE&labelColor=2B101B" alt="Codeforces 1200+" />
   <img src="https://img.shields.io/badge/CGPA-8.32%2F10-4A1A2E?style=for-the-badge&logo=google-scholar&logoColor=F5D0FE&labelColor=2B101B" alt="CGPA" />
 </p>
 
@@ -169,8 +170,9 @@
 | :---: | :---: |
 | **DSA Problems Solved** | `1,441+` |
 | **Active Coding Days** | `583+` |
-| **LeetCode Rating** | `1488` |
-| **CodeChef** | `1★` |
+| **LeetCode** | `Knight` |
+| **CodeChef** | `3★` |
+| **Codeforces** | `1200+` |
 
 </div>
 
