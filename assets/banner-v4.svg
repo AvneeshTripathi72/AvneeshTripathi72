@@ -144,7 +144,7 @@
         Avneesh Kumar Tripathi
       </text>
       <text x="600" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#4A1A28">
-        SE @ CFCS Cloud Solutions  ·  CTO @ Magnevents
+        SE @ CFCS Cloud Solutions  ·  Co-Founder @ Magnevents
       </text>
     </g>
 
@@ -163,7 +163,7 @@
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0" keyTimes="0;0.20;0.37;0.40;0.43;0.57;0.60;0.80;1" dur="15s" repeatCount="indefinite" />
       <text x="600" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.6" fill="url(#titleGrad)">
-        Founder &amp; CTO @ Magnevents
+        Co-Founder @ Magnevents
       </text>
       <text x="600" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#4A1A28">
         Live Entertainment Platform Built on Next.js &amp; AWS
