@@ -1,6 +1,6 @@
 <!-- Animated Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner-cream.svg" alt="Avneesh Kumar Tripathi animated banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner-v2.svg" alt="Avneesh Kumar Tripathi animated banner" />
 </div>
 
 <!-- Typing Animation -->
