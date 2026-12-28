@@ -1,39 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Avneesh Kumar Tripathi">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E1B4B" />
+      <stop offset="0%" stop-color="#120814" />
+      <stop offset="50%" stop-color="#1E0E24" />
+      <stop offset="100%" stop-color="#2D132B" />
     </linearGradient>
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E0E7FF" />
-      <stop offset="45%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#38BDF8" />
+      <stop offset="0%" stop-color="#FFFFFF">
+        <animate attributeName="stop-color" values="#FFFFFF;#FBCFE8;#FFFFFF" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#F9A8D4">
+        <animate attributeName="stop-color" values="#F9A8D4;#FFFFFF;#F9A8D4" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#F472B6">
+        <animate attributeName="stop-color" values="#F472B6;#FBCFE8;#F472B6" dur="5s" repeatCount="indefinite" />
+      </stop>
     </linearGradient>
 
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="1" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FBCFE8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
 
     <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42" />
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
     </radialGradient>
 
     <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#FBCFE8" stop-opacity="0" />
     </radialGradient>
 
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FBCFE8" stroke-opacity="0.07" stroke-width="1" />
     </pattern>
 
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -45,29 +51,48 @@
   <rect width="1200" height="280" rx="20" fill="url(#bg)" />
   <rect width="1200" height="280" rx="20" fill="url(#grid)" />
 
-  <!-- Subtle animated glowing orbs -->
-  <circle cx="220" cy="70" r="190" fill="url(#orb1)">
-    <animate attributeName="cx" values="220;310;220" dur="10s" repeatCount="indefinite" />
-    <animate attributeName="cy" values="70;110;70" dur="8s" repeatCount="indefinite" />
+  <!-- Floating baby pink & white ambient orbs -->
+  <circle cx="210" cy="70" r="200" fill="url(#orb1)">
+    <animate attributeName="cx" values="210;320;210" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="70;115;70" dur="7s" repeatCount="indefinite" />
   </circle>
-  <circle cx="990" cy="210" r="210" fill="url(#orb2)">
-    <animate attributeName="cx" values="990;890;990" dur="12s" repeatCount="indefinite" />
-    <animate attributeName="cy" values="210;160;210" dur="9s" repeatCount="indefinite" />
+  <circle cx="990" cy="210" r="215" fill="url(#orb2)">
+    <animate attributeName="cx" values="990;870;990" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="210;155;210" dur="8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle floating sparkle particles -->
+  <circle cx="140" cy="180" r="2.2" fill="#FFFFFF">
+    <animate attributeName="cy" values="195;140;195" dur="6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.15;0.9;0.15" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="290" cy="220" r="1.8" fill="#FBCFE8">
+    <animate attributeName="cy" values="230;175;230" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;0.85;0.2" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="920" cy="80" r="2.4" fill="#F9A8D4">
+    <animate attributeName="cy" values="95;50;95" dur="6.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;0.95;0.2" dur="6.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1070" cy="120" r="1.9" fill="#FFFFFF">
+    <animate attributeName="cy" values="135;85;135" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.15;0.9;0.15" dur="5s" repeatCount="indefinite" />
   </circle>
 
   <!-- Corner brackets -->
-  <path d="M 28 54 L 28 28 L 54 28" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.5" />
-  <path d="M 1146 28 L 1172 28 L 1172 54" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.5" />
-  <path d="M 28 226 L 28 252 L 54 252" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.5" />
-  <path d="M 1146 252 L 1172 252 L 1172 226" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.5" />
+  <path d="M 28 54 L 28 28 L 54 28" fill="none" stroke="#F9A8D4" stroke-width="2" stroke-opacity="0.65" />
+  <path d="M 1146 28 L 1172 28 L 1172 54" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.6" />
+  <path d="M 28 226 L 28 252 L 54 252" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.6" />
+  <path d="M 1146 252 L 1172 252 L 1172 226" fill="none" stroke="#F9A8D4" stroke-width="2" stroke-opacity="0.65" />
 
   <!-- Top status pill -->
   <g transform="translate(600, 62)">
-    <rect x="-155" y="-16" width="310" height="30" rx="15" fill="#1E293B" fill-opacity="0.85" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1" />
-    <circle cx="-132" cy="-1" r="4.5" fill="#10B981">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    <rect x="-155" y="-16" width="310" height="30" rx="15" fill="#2A1228" fill-opacity="0.88" stroke="#F9A8D4" stroke-opacity="0.6" stroke-width="1" />
+    <circle cx="-132" cy="-1" r="4.5" fill="#F472B6">
+      <animate attributeName="r" values="4;5.5;4" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite" />
     </circle>
-    <text x="8" y="4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#CBD5E1">
+    <text x="8" y="4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#FFF1F2">
       AVAILABLE FOR INNOVATIVE BUILDS
     </text>
   </g>
@@ -78,25 +103,25 @@
   </text>
 
   <!-- Animated accent divider -->
-  <rect x="330" y="158" width="540" height="2" rx="1" fill="url(#lineGrad)">
-    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite" />
+  <rect x="330" y="158" width="540" height="2.5" rx="1.25" fill="url(#lineGrad)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite" />
   </rect>
 
   <!-- Subtitle -->
-  <text x="600" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">
+  <text x="600" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#FFFFFF">
     Full-Stack Developer  ·  Cloud &amp; AWS Builder  ·  React Native Engineer
   </text>
 
   <!-- Role line -->
-  <text x="600" y="222" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#94A3B8">
+  <text x="600" y="222" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#FBCFE8">
     SDE Intern @ CFCS Cloud Solutions  |  Founder &amp; CFO @ Magnevents  |  B.Tech CSE '27
   </text>
 
-  <!-- Subtle animated bottom border bar -->
+  <!-- Animated bottom accent bar -->
   <rect x="0" y="274" width="1200" height="6" rx="3" fill="url(#lineGrad)">
-    <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3.5s" repeatCount="indefinite" />
   </rect>
 
   <!-- Outer border -->
-  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#F9A8D4" stroke-opacity="0.35" stroke-width="1.5" />
 </svg>
