@@ -1,7 +1,10 @@
 <!-- Animated Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner.svg?v=5" alt="Avneesh Kumar Tripathi animated banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner.svg?v=4" alt="Avneesh Kumar Tripathi animated banner" />
 </div>
+
+
+
 
 <!-- Typing Animation -->
 <p align="center">
