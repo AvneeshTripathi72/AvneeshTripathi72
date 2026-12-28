@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Avneesh Kumar Tripathi">
+  <defs>
+    <!-- Animated multi-stop warm cream / ivory / rose-wine gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF">
+        <animate attributeName="stop-color" values="#FFFFFF;#F7EDE2;#FFF5F5;#FFFFFF" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#FAF0E6">
+        <animate attributeName="stop-color" values="#FAF0E6;#F3E0E4;#F5E6D3;#FAF0E6" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#EED8CE">
+        <animate attributeName="stop-color" values="#EED8CE;#E8C8D2;#F2E0D0;#EED8CE" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Rich animated wine-rose-espresso title gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A0E1B">
+        <animate attributeName="stop-color" values="#3A0E1B;#7C2D42;#3A0E1B" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#7C2D42">
+        <animate attributeName="stop-color" values="#7C2D42;#A84460;#7C2D42" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#3A0E1B">
+        <animate attributeName="stop-color" values="#3A0E1B;#9B3D57;#3A0E1B" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Animated gradient divider -->
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A2738" stop-opacity="0" />
+      <stop offset="30%" stop-color="#9B3D57" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#6A2738" stop-opacity="1" />
+      <stop offset="70%" stop-color="#C08497" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#6A2738" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Soft ambient radial orbs -->
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9B3D57" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#9B3D57" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4A373" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#D4A373" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6A2738" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#6A2738" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Wave gradients -->
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A2738" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#A84460" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6A2738" stop-opacity="0.14" />
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A0E1B" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#6A2738" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#8C7262" stop-opacity="0.14" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8C7262" stroke-opacity="0.09" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="rounded">
+      <rect width="1200" height="280" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <!-- Animated cream/ivory/rose gradient base -->
+    <rect width="1200" height="280" fill="url(#bg)" />
+    <rect width="1200" height="280" fill="url(#grid)" />
+
+    <!-- Drifting gradient orbs -->
+    <circle cx="180" cy="60" r="220" fill="url(#orb1)">
+      <animate attributeName="cx" values="180;340;180" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="60;130;60" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1020" cy="200" r="240" fill="url(#orb2)">
+      <animate attributeName="cx" values="1020;840;1020" dur="9.5s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="200;120;200" dur="7.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="250" r="200" fill="url(#orb3)">
+      <animate attributeName="cx" values="520;680;520" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="r" values="180;230;180" dur="6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated flowing bottom waves -->
+    <path d="M0,235 Q300,200 600,235 T1200,235 L1200,280 L0,280 Z" fill="url(#wave1)">
+      <animate attributeName="d"
+        values="M0,235 Q300,200 600,235 T1200,235 L1200,280 L0,280 Z;
+                M0,225 Q300,255 600,225 T1200,225 L1200,280 L0,280 Z;
+                M0,235 Q300,200 600,235 T1200,235 L1200,280 L0,280 Z"
+        dur="7s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,250 Q300,272 600,250 T1200,250 L1200,280 L0,280 Z" fill="url(#wave2)">
+      <animate attributeName="d"
+        values="M0,250 Q300,272 600,250 T1200,250 L1200,280 L0,280 Z;
+                M0,258 Q300,230 600,258 T1200,258 L1200,280 L0,280 Z;
+                M0,250 Q300,272 600,250 T1200,250 L1200,280 L0,280 Z"
+        dur="5.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Floating sparkle particles -->
+    <circle cx="130" cy="175" r="2.8" fill="#6A2738">
+      <animate attributeName="cy" values="190;115;190" dur="5.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.15;0.75;0.15" dur="5.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="265" cy="80" r="2.2" fill="#A84460">
+      <animate attributeName="cy" values="95;45;95" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="940" cy="75" r="2.6" fill="#6A2738">
+      <animate attributeName="cy" values="95;40;95" dur="5.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.18;0.78;0.18" dur="5.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="150" r="2.4" fill="#8C7262">
+      <animate attributeName="cy" values="165;100;165" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Pulsing refined corner brackets -->
+    <path d="M 28 56 L 28 28 L 56 28" fill="none" stroke="#6A2738" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.35;0.85;0.35" dur="3.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 1144 28 L 1172 28 L 1172 56" fill="none" stroke="#8C7262" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.85;0.35;0.85" dur="3.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 28 224 L 28 252 L 56 252" fill="none" stroke="#8C7262" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.85;0.35;0.85" dur="3.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 1144 252 L 1172 252 L 1172 224" fill="none" stroke="#6A2738" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.35;0.85;0.35" dur="3.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Main Title -->
+    <text x="600" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="55" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">
+      Avneesh Kumar Tripathi
+    </text>
+
+    <!-- Animated pulsing divider -->
+    <rect x="310" y="142" width="580" height="3" rx="1.5" fill="url(#lineGrad)">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="600" y="179" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#4A1A28">
+      Full-Stack Developer  ·  Cloud &amp; AWS Builder  ·  React Native Engineer
+    </text>
+
+    <!-- Role line -->
+    <text x="600" y="210" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#7D6254">
+      SDE Intern @ CFCS Cloud Solutions  |  Founder &amp; CFO @ Magnevents  |  B.Tech CSE '27
+    </text>
+
+    <!-- Animated bottom shimmer bar -->
+    <rect x="0" y="274" width="1200" height="6" fill="url(#lineGrad)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Outer subtle border -->
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#8C7262" stroke-opacity="0.32" stroke-width="1.5" />
+</svg>
