@@ -26,7 +26,7 @@
   <a href="mailto:avneesh.tripathi.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.leetcode.com/a7b9cdm3">
+  <a href="https://leetcode.com/u/AvneeshTripathi/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://codeforces.com/profile/a7b9cdm3">
@@ -152,7 +152,7 @@
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=AvneeshTripathi72&hide_border=true&background=120814&stroke=F9A8D4&ring=F472B6&fire=FBCFE8&currStreakLabel=F9A8D4&sideLabels=FFFFFF&dates=FBCFE8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-  <img height="170" src="https://leetcard.jacoblin.cool/a7b9cdm3?theme=nord&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
+  <img height="170" src="https://leetcard.jacoblin.cool/AvneeshTripathi?theme=nord&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
 </p>
 
 <p align="center">
