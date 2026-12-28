@@ -85,35 +85,23 @@
   <path d="M 28 226 L 28 252 L 54 252" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.6" />
   <path d="M 1146 252 L 1172 252 L 1172 226" fill="none" stroke="#F9A8D4" stroke-width="2" stroke-opacity="0.65" />
 
-  <!-- Top status pill -->
-  <g transform="translate(600, 62)">
-    <rect x="-155" y="-16" width="310" height="30" rx="15" fill="#2A1228" fill-opacity="0.88" stroke="#F9A8D4" stroke-opacity="0.6" stroke-width="1" />
-    <circle cx="-132" cy="-1" r="4.5" fill="#F472B6">
-      <animate attributeName="r" values="4;5.5;4" dur="1.8s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite" />
-    </circle>
-    <text x="8" y="4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#FFF1F2">
-      AVAILABLE FOR INNOVATIVE BUILDS
-    </text>
-  </g>
-
   <!-- Main Title -->
-  <text x="600" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)" filter="url(#glow)">
+  <text x="600" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)" filter="url(#glow)">
     Avneesh Kumar Tripathi
   </text>
 
   <!-- Animated accent divider -->
-  <rect x="330" y="158" width="540" height="2.5" rx="1.25" fill="url(#lineGrad)">
+  <rect x="330" y="144" width="540" height="2.5" rx="1.25" fill="url(#lineGrad)">
     <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite" />
   </rect>
 
   <!-- Subtitle -->
-  <text x="600" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#FFFFFF">
+  <text x="600" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="500" fill="#FFFFFF">
     Full-Stack Developer  ·  Cloud &amp; AWS Builder  ·  React Native Engineer
   </text>
 
   <!-- Role line -->
-  <text x="600" y="222" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#FBCFE8">
+  <text x="600" y="216" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#FBCFE8">
     SDE Intern @ CFCS Cloud Solutions  |  Founder &amp; CFO @ Magnevents  |  B.Tech CSE '27
   </text>
 
