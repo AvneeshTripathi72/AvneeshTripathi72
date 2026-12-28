@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Avneesh Kumar Tripathi">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0E7FF" />
+      <stop offset="45%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1200" height="280" rx="20" fill="url(#bg)" />
+  <rect width="1200" height="280" rx="20" fill="url(#grid)" />
+
+  <!-- Subtle animated glowing orbs -->
+  <circle cx="220" cy="70" r="190" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;310;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="70;110;70" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="990" cy="210" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="990;890;990" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="210;160;210" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Corner brackets -->
+  <path d="M 28 54 L 28 28 L 54 28" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.5" />
+  <path d="M 1146 28 L 1172 28 L 1172 54" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.5" />
+  <path d="M 28 226 L 28 252 L 54 252" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.5" />
+  <path d="M 1146 252 L 1172 252 L 1172 226" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.5" />
+
+  <!-- Top status pill -->
+  <g transform="translate(600, 62)">
+    <rect x="-155" y="-16" width="310" height="30" rx="15" fill="#1E293B" fill-opacity="0.85" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="-132" cy="-1" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="8" y="4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#CBD5E1">
+      AVAILABLE FOR INNOVATIVE BUILDS
+    </text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)" filter="url(#glow)">
+    Avneesh Kumar Tripathi
+  </text>
+
+  <!-- Animated accent divider -->
+  <rect x="330" y="158" width="540" height="2" rx="1" fill="url(#lineGrad)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Subtitle -->
+  <text x="600" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">
+    Full-Stack Developer  ·  Cloud &amp; AWS Builder  ·  React Native Engineer
+  </text>
+
+  <!-- Role line -->
+  <text x="600" y="222" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#94A3B8">
+    SDE Intern @ CFCS Cloud Solutions  |  Founder &amp; CFO @ Magnevents  |  B.Tech CSE '27
+  </text>
+
+  <!-- Subtle animated bottom border bar -->
+  <rect x="0" y="274" width="1200" height="6" rx="3" fill="url(#lineGrad)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1.5" />
+</svg>
