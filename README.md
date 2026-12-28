@@ -1,6 +1,6 @@
 <!-- Animated Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner.svg" alt="Avneesh Kumar Tripathi animated banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner.svg?v=3" alt="Avneesh Kumar Tripathi animated banner" />
 </div>
 
 <!-- Typing Animation -->
@@ -146,13 +146,17 @@
 ### 📊 GitHub & Coding Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AvneeshTripathi72&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Avneesh's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvneeshTripathi72&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=AvneeshTripathi72&show_icons=true&theme=tokyonight&hide_border=true&bg_color=120814&title_color=F9A8D4&icon_color=F472B6&text_color=FFFFFF" alt="Avneesh's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=AvneeshTripathi72&layout=compact&theme=tokyonight&hide_border=true&bg_color=120814&title_color=F9A8D4&text_color=FFFFFF&langs_count=8" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=AvneeshTripathi72&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=AvneeshTripathi72&hide_border=true&background=120814&stroke=F9A8D4&ring=F472B6&fire=FBCFE8&currStreakLabel=F9A8D4&sideLabels=FFFFFF&dates=FBCFE8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
   <img height="170" src="https://leetcard.jacoblin.cool/a7b9cdm3?theme=nord&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AvneeshTripathi72&theme=darkhub&column=7&margin-w=10&margin-h=10&no-frame=true&no-bg=true&title_color=F9A8D4" alt="GitHub Trophies" />
 </p>
 
 <div align="center">
