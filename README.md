@@ -1,6 +1,6 @@
-<!-- Animated Header Wave -->
+<!-- Animated Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:6366f1&height=200&section=header&text=Avneesh%20Kumar%20Tripathi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cloud%20%26%20AWS%20Builder%20%7C%20Founder%20%26%20CFO%20%40%20Magnevents&descSize=16&descAlignY=62&descColor=c7d2fe&animation=fadeIn" alt="Avneesh Kumar Tripathi header banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/AvneeshTripathi72/AvneeshTripathi72/main/assets/banner.svg" alt="Avneesh Kumar Tripathi animated banner" />
 </div>
 
 <!-- Typing Animation -->
