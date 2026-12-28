@@ -135,6 +135,12 @@
 
 ---
 
+## 📱 Latest Projects
+
+- **[Modern Todo List](https://github.com/AvneeshTripathi72/moderntodo-list)** — Bare **React Native CLI** + TypeScript task manager app featuring categories, priorities, search & filters, progress tracking, light/dark themes, persistent local storage (`AsyncStorage`), and automated **GitHub Actions CI/CD** builds for Android APK.
+
+---
+
 <div align="center">
 
 ### 💖 Thanks for visiting my profile!
