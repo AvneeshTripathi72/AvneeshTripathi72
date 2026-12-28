@@ -6,7 +6,7 @@
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://github.com/AvneeshTripathi72">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=640&lines=SE+%40+CFCS+Cloud+Solutions;CTO+%40+Magnevents;LeetCode+Knight+%7C+CodeChef+3%E2%98%85+%7C+CF+1200%2B;React+Native+Engineer;1%2C441%2B+DSA+Problems+Solved" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=640&lines=SE+%40+CFCS+Cloud+Solutions;Founder+%40+Magnevents;LeetCode+Knight+%7C+CodeChef+3%E2%98%85+%7C+CF+1200%2B;React+Native+Engineer;1%2C441%2B+DSA+Problems+Solved" alt="Typing SVG" />
   </a>
 </p>
 
@@ -48,7 +48,7 @@
 ### ⚡ About Me
 
 - 💼 **Software Engineer (SE)** at **CFCS Cloud Solutions** (Noida)
-- 🚀 **Founder & CTO** at **[Magnevents](https://www.magnevents.in/)**
+- 🚀 **Founder** at **[Magnevents](https://www.magnevents.in/)**
 - 🎓 **B.Tech CSE '27** at **KIET Group of Institutions**, Ghaziabad (**8.32 CGPA**)
 - 📍 **Location:** Noida, Uttar Pradesh, India
 - 🏆 **Competitive Programming:** **1,441+ DSA problems solved** · **583+ active days** · LeetCode **Knight** · CodeChef **3★** · Codeforces **1200+**
