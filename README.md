@@ -156,7 +156,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AvneeshTripathi72&theme=darkhub&column=7&margin-w=10&margin-h=10&no-frame=true&no-bg=true&title_color=F9A8D4" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/DSA_Solved-1%2C441%2B-4A1A2E?style=for-the-badge&logo=leetcode&logoColor=F5D0FE&labelColor=2B101B" alt="DSA Solved" />
+  <img src="https://img.shields.io/badge/Active_Days-583%2B-6B2440?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=2B101B" alt="Active Coding Days" />
+  <img src="https://img.shields.io/badge/LeetCode-1488-4A1A2E?style=for-the-badge&logo=leetcode&logoColor=F0ABFC&labelColor=2B101B" alt="LeetCode Rating" />
+  <img src="https://img.shields.io/badge/CodeChef-1%E2%98%85-6B2440?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=2B101B" alt="CodeChef" />
+  <img src="https://img.shields.io/badge/CGPA-8.32%2F10-4A1A2E?style=for-the-badge&logo=google-scholar&logoColor=F5D0FE&labelColor=2B101B" alt="CGPA" />
 </p>
 
 <div align="center">
